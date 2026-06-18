@@ -8,6 +8,7 @@ from rdflib.namespace import DCTERMS, RDF, RDFS
 CACAO = rdflib.Namespace("http://w3id.org/cacao/")
 CACAO_RS = rdflib.Namespace(f"{CACAO}vocab/license/")
 ODRL = rdflib.Namespace("http://www.w3.org/ns/odrl/2/")
+PROFILE = rdflib.URIRef("https://w3id.org/cacao/profile/rights")
 RULES = {
     "PERMISSIONS": (ODRL.permission, ODRL.Permission),
     "OBLIGATIONS": (ODRL.obligation, ODRL.Duty),
@@ -48,6 +49,8 @@ def add_rules(graph, policy, path, educational=False):
 
 
 def validate(graph):
+    for policy in graph.subjects(RDF.type, ODRL.Policy):
+        assert (policy, ODRL.profile, PROFILE) in graph
     for predicate, rule_type in RULES.values():
         for rule in graph.objects(None, predicate):
             assert (rule, RDF.type, rule_type) in graph
@@ -70,6 +73,7 @@ if __name__ == "__main__":
         )
         policy = CACAO_RS[identifier]
         graph.add((policy, RDF.type, ODRL.Policy))
+        graph.add((policy, ODRL.profile, PROFILE))
         add_metadata(graph, policy, directory / "description.tsv")
         add_rules(graph, policy, directory / "rules.tsv", directory.name == "InC-EDU 1.0")
 

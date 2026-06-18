@@ -38,6 +38,7 @@ cacao-rs:CC-BY-NC-ND_4.0 a odrl:Policy ;
                 odrl:synchronize,
                 odrl:textToSpeech,
                 odrl:uninstall ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
@@ -89,6 +90,7 @@ cacao-rs:CC-BY-NC-SA_4.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
@@ -139,6 +141,7 @@ cacao-rs:CC-BY-NC_4.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
@@ -184,6 +187,7 @@ cacao-rs:CC-BY-ND_4.0 a odrl:Policy ;
                 odrl:synchronize,
                 odrl:textToSpeech,
                 odrl:uninstall ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
@@ -238,6 +242,7 @@ cacao-rs:CC-BY-SA_4.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
@@ -291,6 +296,7 @@ cacao-rs:CC-BY_4.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
@@ -306,13 +312,15 @@ cacao-rs:CC0_1.0 a odrl:Policy ;
     odrl:permission [ a odrl:Permission ;
             odrl:action <http://creativecommons.org/ns#DerivativeWorks>,
                 <http://creativecommons.org/ns#Distribution>,
-                <http://creativecommons.org/ns#Reproduction> ] .
+                <http://creativecommons.org/ns#Reproduction> ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> .
 
 cacao-rs:CNE_1.0 a odrl:Policy ;
     rdfs:label "CNE 1.0"@en ;
     dcterms:description "This Rights Statement indicates that the organization that has published the Item has not evaluated the copyright and related rights status of the Item."@en ;
     dcterms:title "Copyright Not Evaluated"@en ;
-    rdfs:seeAlso <http://rightsstatements.org/vocab/CNE/1.0/> .
+    rdfs:seeAlso <http://rightsstatements.org/vocab/CNE/1.0/> ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> .
 
 cacao-rs:InC-EDU_1.0 a odrl:Policy ;
     rdfs:label "InC-EDU 1.0"@en ;
@@ -324,7 +332,8 @@ cacao-rs:InC-EDU_1.0 a odrl:Policy ;
             odrl:constraint [ a odrl:Constraint ;
                     odrl:leftOperand odrl:purpose ;
                     odrl:operator odrl:eq ;
-                    odrl:rightOperand "Educational use"@en ] ] .
+                    odrl:rightOperand "Educational use"@en ] ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> .
 
 cacao-rs:InC-OW-EU_1.0 a odrl:Policy ;
     rdfs:label "InC-OW-EU 1.0"@en ;
@@ -367,6 +376,7 @@ cacao-rs:InC-OW-EU_1.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
@@ -412,6 +422,7 @@ cacao-rs:NoC-NC_1.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
@@ -424,6 +435,7 @@ cacao-rs:NoC-OKLR_1.0 a odrl:Policy ;
     dcterms:description "This Rights Statement indicates that the underlying Work is in the Public Domain, but that there are known restrictions imposed by laws other than copyright and/or related rights on the use of the Item by third parties."@en ;
     dcterms:title "No Copyright - Other Known Legal Restrictions"@en ;
     rdfs:seeAlso <http://rightsstatements.org/vocab/NoC-OKLR/1.0/> ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
@@ -472,6 +484,7 @@ cacao-rs:PDM a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
     odrl:prohibition [ a odrl:Prohibition ;
             odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
