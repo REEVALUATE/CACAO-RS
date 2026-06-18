@@ -1,15 +1,22 @@
 @prefix cacao-rs: <http://w3id.org/cacao/vocab/license/> .
-@prefix cc: <http://creativecommons.org/ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 cacao-rs:CC-BY-NC-ND_4.0 a odrl:Policy ;
-    odrl:obligation [ odrl:action cc:Attribution,
-                cc:Notice,
+    rdfs:label "CC BY-NC-ND 4.0"@en ;
+    dcterms:description "This license allows reusers to copy and redistribute the material in any medium or format in unadapted form only for noncommercial purposes only and only so long as attribution is given to the creator."@en ;
+    dcterms:title "Attribution-NonCommercial-NoDerivatives 4.0 International"@en ;
+    rdfs:seeAlso <https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en> ;
+    odrl:obligation [ a odrl:Duty ;
+            odrl:action <http://creativecommons.org/ns#Attribution>,
+                <http://creativecommons.org/ns#Notice>,
                 odrl:attribute,
                 odrl:inform ] ;
-    odrl:permission [ odrl:action cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction>,
+                <http://creativecommons.org/ns#Sharing>,
                 odrl:archive,
                 odrl:concurrentUse,
                 odrl:delete,
@@ -31,22 +38,30 @@ cacao-rs:CC-BY-NC-ND_4.0 a odrl:Policy ;
                 odrl:synchronize,
                 odrl:textToSpeech,
                 odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
                 odrl:watermark ] .
 
 cacao-rs:CC-BY-NC-SA_4.0 a odrl:Policy ;
-    odrl:obligation [ odrl:action cc:Attribution,
-                cc:Notice,
-                cc:ShareAlike,
+    rdfs:label "CC BY-NC-SA 4.0"@en ;
+    dcterms:description "This license allows reusers to share (copy and redistribute the material in any medium or format) and adapt (remix transform and build upon the material) for noncommercial purposes only as long as attribution is given to the creator and if the material is remixed transformed or built upon the modified material must be licensed under identical terms."@en ;
+    dcterms:title "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"@en ;
+    rdfs:seeAlso <https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode> ;
+    odrl:obligation [ a odrl:Duty ;
+            odrl:action <http://creativecommons.org/ns#Attribution>,
+                <http://creativecommons.org/ns#Notice>,
+                <http://creativecommons.org/ns#ShareAlike>,
                 odrl:attribute,
                 odrl:inform ] ;
-    odrl:permission [ odrl:action cc:DerivativeWorks,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#DerivativeWorks>,
+                <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction>,
+                <http://creativecommons.org/ns#Sharing>,
                 odrl:aggregate,
                 odrl:annotate,
                 odrl:anonymize,
@@ -75,21 +90,29 @@ cacao-rs:CC-BY-NC-SA_4.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
                 odrl:watermark ] .
 
 cacao-rs:CC-BY-NC_4.0 a odrl:Policy ;
-    odrl:obligation [ odrl:action cc:Attribution,
-                cc:Notice,
+    rdfs:label "CC BY-NC 4.0"@en ;
+    dcterms:description "This license allows reusers to share (copy and redistribute the material in any medium or format) and adapt (remix transform and build upon the material) for noncommercial purposes only so long as attribution is given to the creator. Reusers may not apply legal terms or technological measures that legally restrict others from doing anything the license permits."@en ;
+    dcterms:title "Creative Commons Attribution-NonCommercial 4.0 International"@en ;
+    rdfs:seeAlso <https://creativecommons.org/licenses/by-nc/4.0/legalcode.en> ;
+    odrl:obligation [ a odrl:Duty ;
+            odrl:action <http://creativecommons.org/ns#Attribution>,
+                <http://creativecommons.org/ns#Notice>,
                 odrl:attribute,
                 odrl:inform ] ;
-    odrl:permission [ odrl:action cc:DerivativeWorks,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#DerivativeWorks>,
+                <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction>,
+                <http://creativecommons.org/ns#Sharing>,
                 odrl:aggregate,
                 odrl:annotate,
                 odrl:anonymize,
@@ -118,21 +141,29 @@ cacao-rs:CC-BY-NC_4.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
                 odrl:watermark ] .
 
 cacao-rs:CC-BY-ND_4.0 a odrl:Policy ;
-    odrl:obligation [ odrl:action cc:Attribution,
-                cc:Notice,
+    rdfs:label "CC BY-ND 4.0"@en ;
+    dcterms:description "This license allows reusers to copy and redistribute the material in any medium or format for any purpose, even commercially, as long as attribution is given to the creator and the material is not modified. If you remix, transform, or build upon the material, you may not distribute the modified material."@en ;
+    dcterms:title "Creative Commons Attribution-NoDerivatives 4.0 International Public License"@en ;
+    rdfs:seeAlso <https://creativecommons.org/licenses/by-nd/4.0/legalcode.en> ;
+    odrl:obligation [ a odrl:Duty ;
+            odrl:action <http://creativecommons.org/ns#Attribution>,
+                <http://creativecommons.org/ns#Notice>,
                 odrl:attribute,
                 odrl:inform ] ;
-    odrl:permission [ odrl:action cc:CommercialUse,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#CommercialUse>,
+                <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction>,
+                <http://creativecommons.org/ns#Sharing>,
                 odrl:archive,
                 odrl:compensate,
                 odrl:concurrentUse,
@@ -156,23 +187,31 @@ cacao-rs:CC-BY-ND_4.0 a odrl:Policy ;
                 odrl:synchronize,
                 odrl:textToSpeech,
                 odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
                 odrl:watermark ] .
 
 cacao-rs:CC-BY-SA_4.0 a odrl:Policy ;
-    odrl:obligation [ odrl:action cc:Attribution,
-                cc:Notice,
-                cc:ShareAlike,
+    rdfs:label "CC BY-SA 4.0"@en ;
+    dcterms:description "This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, so long as attribution is given to the creator. The license allows for commercial use. If you remix, adapt, or build upon the material, you must license the modified material under identical terms."@en ;
+    dcterms:title "Creative Commons Attribution-ShareAlike 4.0 International"@en ;
+    rdfs:seeAlso <https://creativecommons.org/licenses/by-sa/4.0/legalcode> ;
+    odrl:obligation [ a odrl:Duty ;
+            odrl:action <http://creativecommons.org/ns#Attribution>,
+                <http://creativecommons.org/ns#Notice>,
+                <http://creativecommons.org/ns#ShareAlike>,
                 odrl:attribute,
                 odrl:inform ] ;
-    odrl:permission [ odrl:action cc:CommercialUse,
-                cc:DerivativeWorks,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#CommercialUse>,
+                <http://creativecommons.org/ns#DerivativeWorks>,
+                <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction>,
+                <http://creativecommons.org/ns#Sharing>,
                 odrl:aggregate,
                 odrl:annotate,
                 odrl:anonymize,
@@ -203,22 +242,30 @@ cacao-rs:CC-BY-SA_4.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
                 odrl:watermark ] .
 
 cacao-rs:CC-BY_4.0 a odrl:Policy ;
-    odrl:obligation [ odrl:action cc:Attribution,
-                cc:Notice,
+    rdfs:label "CC BY 4.0"@en ;
+    dcterms:description "This license allows reusers to distribute, remix, adapt, and build upon the material in any medium or format for any purpose, even commercially, so long as attribution is given to the creator. Reusers must give appropriate credit, provide a link to the license, and indicate if changes were made. Reusers may do so in any reasonable manner, but not in any way that suggests the licensor endorses the reuser or their use. Reusers may not apply legal terms or technological measures that legally restrict others from doing anything the license permits."@en ;
+    dcterms:title "Creative Commons Attribution 4.0 International Public License"@en ;
+    rdfs:seeAlso <https://creativecommons.org/licenses/by/4.0/legalcode> ;
+    odrl:obligation [ a odrl:Duty ;
+            odrl:action <http://creativecommons.org/ns#Attribution>,
+                <http://creativecommons.org/ns#Notice>,
                 odrl:attribute,
                 odrl:inform ] ;
-    odrl:permission [ odrl:action cc:CommercialUse,
-                cc:DerivativeWorks,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#CommercialUse>,
+                <http://creativecommons.org/ns#DerivativeWorks>,
+                <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction>,
+                <http://creativecommons.org/ns#Sharing>,
                 odrl:aggregate,
                 odrl:annotate,
                 odrl:anonymize,
@@ -249,111 +296,56 @@ cacao-rs:CC-BY_4.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
                 odrl:watermark ] .
 
 cacao-rs:CC0_1.0 a odrl:Policy ;
-    odrl:obligation [ ] ;
-    odrl:permission [ odrl:action cc:CommercialUse,
-                cc:DerivativeWorks,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
-                odrl:aggregate,
-                odrl:annotate,
-                odrl:anonymize,
-                odrl:archive,
-                odrl:compensate,
-                odrl:concurrentUse,
-                odrl:delete,
-                odrl:derive,
-                odrl:digitize,
-                odrl:display,
-                odrl:distribute,
-                odrl:execute,
-                odrl:extract,
-                odrl:include,
-                odrl:index,
-                odrl:install,
-                odrl:modify,
-                odrl:move,
-                odrl:play,
-                odrl:present,
-                odrl:print,
-                odrl:read,
-                odrl:reproduce,
-                odrl:sell,
-                odrl:stream,
-                odrl:synchronize,
-                odrl:textToSpeech,
-                odrl:transform,
-                odrl:translate,
-                odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
-                odrl:grantUse,
-                odrl:nextPolicy,
-                odrl:reviewPolicy,
-                odrl:watermark ] .
+    rdfs:label "CC0"@en ;
+    dcterms:description "CC0 enables creators and owners of copyright- or database-protected content to waive those interests in their works and thereby place them as completely as possible in the public domain, so that others may freely build upon, enhance and reuse the works for any purposes without restriction under copyright or database law. The person who associated a work with CC0 has dedicated the work to the public domain by waiving all of his or her rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission."@en ;
+    dcterms:title "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"@en ;
+    rdfs:seeAlso <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#DerivativeWorks>,
+                <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction> ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> .
 
 cacao-rs:CNE_1.0 a odrl:Policy ;
-    odrl:obligation [ ] ;
-    odrl:permission [ ] ;
-    odrl:prohibition [ ] .
+    rdfs:label "CNE 1.0"@en ;
+    dcterms:description "This Rights Statement indicates that the organization that has published the Item has not evaluated the copyright and related rights status of the Item."@en ;
+    dcterms:title "Copyright Not Evaluated"@en ;
+    rdfs:seeAlso <http://rightsstatements.org/vocab/CNE/1.0/> ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> .
 
 cacao-rs:InC-EDU_1.0 a odrl:Policy ;
-    odrl:obligation [ ] ;
-    odrl:permission [ odrl:action cc:DerivativeWorks,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
-                odrl:aggregate,
-                odrl:annotate,
-                odrl:anonymize,
-                odrl:archive,
-                odrl:concurrentUse,
-                odrl:delete,
-                odrl:derive,
-                odrl:digitize,
-                odrl:display,
-                odrl:distribute,
-                odrl:execute,
-                odrl:extract,
-                odrl:include,
-                odrl:index,
-                odrl:install,
-                odrl:modify,
-                odrl:move,
-                odrl:play,
-                odrl:present,
-                odrl:print,
-                odrl:read,
-                odrl:reproduce,
-                odrl:stream,
-                odrl:synchronize,
-                odrl:textToSpeech,
-                odrl:transform,
-                odrl:translate,
-                odrl:uninstall ;
+    rdfs:label "InC-EDU 1.0"@en ;
+    dcterms:description "This Rights Statement indicates that the Item labeled with this Rights Statement is in copyright but that educational use is allowed without the need to obtain additional permission."@en ;
+    dcterms:title "In Copyright - Educational Use Permitted"@en ;
+    rdfs:seeAlso <http://rightsstatements.org/vocab/InC-EDU/1.0/> ;
+    odrl:permission [ a odrl:Permission ;
+            odrl:action odrl:use ;
             odrl:constraint [ a odrl:Constraint ;
                     odrl:leftOperand odrl:purpose ;
-                    odrl:operator odrl:equals ;
-                    odrl:rightOperand "Educational use" ] ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
-                odrl:grantUse,
-                odrl:nextPolicy,
-                odrl:reviewPolicy,
-                odrl:watermark ] .
+                    odrl:operator odrl:eq ;
+                    odrl:rightOperand "Educational use"@en ] ] ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> .
 
 cacao-rs:InC-OW-EU_1.0 a odrl:Policy ;
-    odrl:obligation [ ] ;
-    odrl:permission [ odrl:action cc:CommercialUse,
-                cc:DerivativeWorks,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
+    rdfs:label "InC-OW-EU 1.0"@en ;
+    dcterms:description "This Rights Statement indicates that the Item labeled with this Rights Statement has been identified as an ‘Orphan Work’ under the terms of the EU Orphan Works Directive."@en ;
+    dcterms:title "In Copyright - EU Orphan Work"@en ;
+    rdfs:seeAlso <http://rightsstatements.org/vocab/InC-OW-EU/1.0/> ;
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#CommercialUse>,
+                <http://creativecommons.org/ns#DerivativeWorks>,
+                <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction>,
+                <http://creativecommons.org/ns#Sharing>,
                 odrl:aggregate,
                 odrl:annotate,
                 odrl:anonymize,
@@ -384,18 +376,24 @@ cacao-rs:InC-OW-EU_1.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
                 odrl:watermark ] .
 
 cacao-rs:NoC-NC_1.0 a odrl:Policy ;
-    odrl:obligation [ ] ;
-    odrl:permission [ odrl:action cc:DerivativeWorks,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
+    rdfs:label "NoC-NC 1.0"@en ;
+    dcterms:description "This Rights Statement indicates that the underlying Work is in the Public Domain, but the organization that has published the Item is contractually required to allow only non-commercial use by third parties."@en ;
+    dcterms:title "No Copyright - Non-Commercial Use Only"@en ;
+    rdfs:seeAlso <http://rightsstatements.org/vocab/NoC-NC/1.0/> ;
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#DerivativeWorks>,
+                <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction>,
+                <http://creativecommons.org/ns#Sharing>,
                 odrl:aggregate,
                 odrl:annotate,
                 odrl:anonymize,
@@ -424,28 +422,38 @@ cacao-rs:NoC-NC_1.0 a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
                 odrl:watermark ] .
 
 cacao-rs:NoC-OKLR_1.0 a odrl:Policy ;
-    odrl:obligation [ ] ;
-    odrl:permission [ ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    rdfs:label "NoC-OKLR 1.0"@en ;
+    dcterms:description "This Rights Statement indicates that the underlying Work is in the Public Domain, but that there are known restrictions imposed by laws other than copyright and/or related rights on the use of the Item by third parties."@en ;
+    dcterms:title "No Copyright - Other Known Legal Restrictions"@en ;
+    rdfs:seeAlso <http://rightsstatements.org/vocab/NoC-OKLR/1.0/> ;
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
                 odrl:watermark ] .
 
 cacao-rs:PDM a odrl:Policy ;
-    odrl:obligation [ ] ;
-    odrl:permission [ odrl:action cc:CommercialUse,
-                cc:DerivativeWorks,
-                cc:Distribution,
-                cc:Reproduction,
-                cc:Sharing,
+    rdfs:label "PDM"@en ;
+    dcterms:description "The Public Domain Mark (PDM) is a tool that allows anyone to mark and tag a work that is free of known copyright restrictions worldwide, all in a way that clearly communicates that status to the public and allows it to be easily discoverable. The PDM is not a legal instrument like CC0 or Creative Commons licenses there is no accompanying legal code or agreement. It should only be used to label a work that is already free of known copyright restrictions around the world. When a work is marked with PDM, it signifies that you can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission under copyright law."@en ;
+    dcterms:title "Public Domain Mark 1.0 Universal"@en ;
+    rdfs:seeAlso <https://creativecommons.org/publicdomain/mark/1.0/deed.en> ;
+    odrl:permission [ a odrl:Permission ;
+            odrl:action <http://creativecommons.org/ns#CommercialUse>,
+                <http://creativecommons.org/ns#DerivativeWorks>,
+                <http://creativecommons.org/ns#Distribution>,
+                <http://creativecommons.org/ns#Reproduction>,
+                <http://creativecommons.org/ns#Sharing>,
                 odrl:aggregate,
                 odrl:annotate,
                 odrl:anonymize,
@@ -476,7 +484,9 @@ cacao-rs:PDM a odrl:Policy ;
                 odrl:transform,
                 odrl:translate,
                 odrl:uninstall ] ;
-    odrl:prohibition [ odrl:action odrl:ensureExclusivity,
+    odrl:profile <https://w3id.org/cacao/profile/rights> ;
+    odrl:prohibition [ a odrl:Prohibition ;
+            odrl:action odrl:ensureExclusivity,
                 odrl:grantUse,
                 odrl:nextPolicy,
                 odrl:reviewPolicy,
